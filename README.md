@@ -22,7 +22,7 @@ As a builder in the AI space, I bridge the gap between raw data and intelligent 
 a multi-agent medical assistant, a drug interaction detection platform, or a real-time 
 fraud detection pipeline, I approach every problem with engineering rigor and a product mindset.
 
-- 💼 Data Scientist & AI Engineer | 2.5+ years in Data & AI
+- 💼 Data Scientist & AI Engineer | 3 years in Data & AI
 - 🤖 Building production-grade systems with **LLMs, RAG, LangChain, LangGraph & Agentic AI**
 - ⚙️ Experienced in deploying scalable solutions with **FastAPI, Docker, Kafka & MLflow**
 - 🔍 Passionate about **MLOps, Generative AI**, and real-world AI automation
